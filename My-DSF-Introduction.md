@@ -34,7 +34,7 @@ For us to reduce delay, we need to know the point of delay along the cancer care
 3. from presentation to a specialist to a definite diagnosis of cancer.
 4. cancer survivorship period
 
-### data for estimation of delay
+### Data for estimation of delay
 The [website of the Society for Thoracic Surgeons](https://www.sts.org/) has been maintaining a national [database](https://www.sts.org/registries/sts-national-database/general-thoracic-surgery-database) for over 5 years. 
 
 The Data collection form is as shown
@@ -70,9 +70,12 @@ fidelity of the merger
 How to access period 1 which will be in EMR 
 
 ### actionable points
-Delay in period 1 can be reduced by health education in the community
-Delay in period 2 can be reduced by audit of process and increased index of suspicion
-Delay in period 3 can be reduced by audit of process
+Delay in period 1 can be reduced by health education in the community.
+
+Delay in period 2 can be reduced by audit of process and increased index of suspicion.
+
+Delay in period 3 can be reduced by audit of process.
+
 Period 4 can be increased by reducing periods 1,2 & 3 hence making diagnosis early.  
 
 
