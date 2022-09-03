@@ -75,7 +75,7 @@ Patients decision not to be tested.
 
 Disparities due to social determinants.
 
-### actionable points
+### Actionable points
 Delay in period 1 can be reduced by health education in the community.
 
 Delay in period 2 can be reduced by audit of process and increased index of suspicion.
