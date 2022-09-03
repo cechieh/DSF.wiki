@@ -35,7 +35,7 @@ For us to reduce delay, we need to know the point of delay along the cancer care
 4. cancer survivorship period
 
 ### Data for estimation of delay
-The [website of the Society for Thoracic Surgeons](https://www.sts.org/) has been maintaining a national [database](https://www.sts.org/registries/sts-national-database/general-thoracic-surgery-database) for over 5 years. 
+The [Society for Thoracic Surgeons](https://www.sts.org/) has been maintaining a national [database](https://www.sts.org/registries/sts-national-database/general-thoracic-surgery-database) for over 5 years. 
 
 The Data collection form is as shown
 
