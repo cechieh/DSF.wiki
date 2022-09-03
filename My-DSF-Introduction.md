@@ -69,6 +69,12 @@ completeness of data entry
 fidelity of the merger
 How to access period 1 which will be in EMR 
 
+
+### Limitations of the framework
+Patients decision not to be tested.
+
+Disparities due to social determinants.
+
 ### actionable points
 Delay in period 1 can be reduced by health education in the community.
 
@@ -77,5 +83,6 @@ Delay in period 2 can be reduced by audit of process and increased index of susp
 Delay in period 3 can be reduced by audit of process.
 
 Period 4 can be increased by reducing periods 1,2 & 3 hence making diagnosis early.  
+
 
 
