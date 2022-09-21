@@ -70,6 +70,26 @@ Here is the policy just for reference https://sharing.nih.gov/data-management-an
 
 https://arstechnica.com/science/2022/08/us-government-to-make-all-research-it-funds-open-access-on-publication/
 
+https://github.com/clizarraga-UAD7/Workshops/wiki
+
+https://github.com/ua-data7/LearningResources/wiki
+
+https://mlflow.org
+
+https://www.databricks.com/
+
+https://www.zotero.org/support/google_docs
+
+this  [website](https://financialservices.arizona.edu/purchasing/tax-info#:~:text=Out%20of%20state%20vendors%20charging,ID%20Number%20is%2074%2D2652689.)
+I request that this edited version be authenticated if it is accepted by you.
+
+
+https://docs.github.com/en/education/manage-coursework-with-github-classroom/integrate-github-classroom-with-an-ide/using-github-codespaces-with-github-classroom
+
+https://desktop.github.com/
+
+
+
 
 
 
