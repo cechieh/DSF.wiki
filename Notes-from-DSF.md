@@ -88,6 +88,9 @@ https://docs.github.com/en/education/manage-coursework-with-github-classroom/int
 
 https://desktop.github.com/
 
+https://choosealicense.com/
+
+
 
 
 
