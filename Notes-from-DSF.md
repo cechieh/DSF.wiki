@@ -90,6 +90,12 @@ https://desktop.github.com/
 
 https://choosealicense.com/
 
+https://radiolab.org/episodes/40000-recipes-murder
+
+https://cyverse-learning-materials.github.io/foss/02_project_management/
+
+https://zenodo.org/communities/cyverse?page=1&size=20
+
 
 
 
