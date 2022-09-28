@@ -96,6 +96,51 @@ https://cyverse-learning-materials.github.io/foss/02_project_management/
 
 https://zenodo.org/communities/cyverse?page=1&size=20
 
+https://en.wikipedia.org/wiki/List_of_electronic_laboratory_notebook_software_packages
+
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424
+
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424
+
+https://github.com/mlflow/mlflow
+
+File pads: relative file pad and absolute file pads
+
+Debugging your code
+
+https://data.library.arizona.edu/data-management/best-practices/data-project-organization
+
+https://softwarelicense.arizona.edu/departments
+
+https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks
+
+https://thenewstack.io/why-literate-programming-might-help-you-write-better-code/#:~:text=What%20Is%20Literate%20Programming%3F,commentary%20and%20explanation%20being%20secondary.
+
+https://blog.jupyter.org/genomic-data-representation-in-jupyter-c57a5bb518d6  (Jupiter notebooks for genomics)
+
+$ salloc--job-name=interactive --mem-per-cpu=4GB --nodes=1--ntasks=1 --time=01:00:00 --account=windfall --partition=windfa
+
+https://www.markdownguide.org/cheat-sheet/
+
+https://www.markdownguide.org/basic-syntax/
+
+https://mljar.com/blog/jupyter-notebook-insert-image/
+
+https://colab.research.google.com/
+https://code.visualstudio.com/download
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
