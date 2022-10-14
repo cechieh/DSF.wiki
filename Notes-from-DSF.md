@@ -129,6 +129,23 @@ https://mljar.com/blog/jupyter-notebook-insert-image/
 https://colab.research.google.com/
 https://code.visualstudio.com/download
 
+https://www.forbes.com/advisor/business/raci-chart/
+
+https://learngitbranching.js.org/
+
+https://www.gitpod.io/
+
+https://education.github.com/
+
+https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github
+
+https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell
+
+
+https://swcarpentry.github.io/git-novice/
+
+https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language
+
 
 
 
