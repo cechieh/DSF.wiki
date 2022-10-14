@@ -146,6 +146,11 @@ https://swcarpentry.github.io/git-novice/
 
 https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language
 
+https://irods.org/uploads/2012/08/irods-admin.pdf
+https://irods.org
+rsalcido06@arizona.edu
+
+
 
 
 
