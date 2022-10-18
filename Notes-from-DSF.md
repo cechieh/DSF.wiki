@@ -151,6 +151,15 @@ https://irods.org
 rsalcido06@arizona.edu
 
 
+Democratizing innovation
+
+https://github.com/clizarraga-UAD7/Notebooks/blob/main/ReadingDataFiles.ipynb
+
+https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis
+
+Collection of Datasets: https://github.com/clizarraga-UAD7/Datasets
+
+
 
 
 
