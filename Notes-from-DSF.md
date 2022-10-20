@@ -16,6 +16,8 @@ https://ocsdnet.org/manifesto/open-science-manifesto/
 
 https://datascience.codata.org/articles/10.5334/dsj-2020-043/
 
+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 (PAT)
+
 What does it mean to be indigenous
 
 https://native-land.ca/
