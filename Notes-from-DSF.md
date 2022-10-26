@@ -161,6 +161,22 @@ https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis
 
 Collection of Datasets: https://github.com/clizarraga-UAD7/Datasets
 
+https://www.connectedpapers.com/
+
+https://www.semanticscholar.org/
+
+https://openknowledgemaps.org/
+
+https://elicit.org
+
+https://github.com/allisonhorst/stats-illustrations
+
+https://rpsychologist.com/
+
+
+
+
+
 
 
 
