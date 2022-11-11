@@ -173,6 +173,22 @@ https://github.com/allisonhorst/stats-illustrations
 
 https://rpsychologist.com/
 
+https://hackmd.io/58ZANH_JRB6vYZ9Ku5h7jQ
+
+https://docs.google.com/spreadsheets/d/1TfjVaNe6tGSk9TT0qpZPSYfUOolPr6sT8s9WX4Hm7sM/edit#gid=1244457995
+
+https://cyverse-learning-materials.github.io/foss/03_managing_data/
+
+https://hackmd.io/xo1qsD4ZREGEhVWw7zvOkw hackmd of hackmds
+
+https://cyverse-learning-materials.github.io/foss/04_documentation_communication/#project-documentation  (how to host a website on github materials on MK docs)
+
+https://squidfunk.github.io/mkdocs-material/  (steps/ materials for website)
+
+
+
+
+
 
 
 
